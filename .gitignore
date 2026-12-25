@@ -1,0 +1,42 @@
+# Xilinx Vivado generated directories
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.sdk/
+.Xil/
+xsim.dir/
+ipshared/
+
+# Vivado logs, journals, binaries & checkpoints
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.pb
+*.wdb
+*.ltx
+webtalk*
+vivado_pid*.zip
+
+# Archives & local backups
+*.rar
+*.zip
+*.7z
+backup_*/
+
+# Python & MATLAB
+__pycache__/
+*.pyc
+.venv/
+*.asv
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

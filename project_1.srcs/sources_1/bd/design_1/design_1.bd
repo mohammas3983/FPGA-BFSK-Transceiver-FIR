@@ -1,0 +1,787 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x76C4B3154AD9B5FA",
+      "device": "xc7z020clg400-2",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2020.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "dds_compiler_0": "",
+      "ila_0": "",
+      "fir_compiler_0": "",
+      "fir_compiler_1": "",
+      "xlslice_0": "",
+      "bfsk_tx_control_0": "",
+      "bfsk_noise_channel_0": "",
+      "bfsk_rx_detector_0": "",
+      "clk_wiz": "",
+      "bfsk_rx_buffer_0": "",
+      "xlconstant_0": ""
+    },
+    "ports": {
+      "clk_50MHz": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clk_in1_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "50000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "dds_compiler_0": {
+        "vlnv": "xilinx.com:ip:dds_compiler:6.0",
+        "xci_name": "design_1_dds_compiler_0_0",
+        "parameters": {
+          "DATA_Has_TLAST": {
+            "value": "Not_Required"
+          },
+          "Frequency_Resolution": {
+            "value": "0.4"
+          },
+          "Has_TREADY": {
+            "value": "false"
+          },
+          "Latency": {
+            "value": "7"
+          },
+          "Mode_of_Operation": {
+            "value": "Standard"
+          },
+          "Noise_Shaping": {
+            "value": "None"
+          },
+          "Output_Frequency1": {
+            "value": "0"
+          },
+          "Output_Selection": {
+            "value": "Sine"
+          },
+          "Output_Width": {
+            "value": "16"
+          },
+          "PINC1": {
+            "value": "0"
+          },
+          "Parameter_Entry": {
+            "value": "Hardware_Parameters"
+          },
+          "Phase_Increment": {
+            "value": "Streaming"
+          },
+          "Phase_Width": {
+            "value": "32"
+          },
+          "Phase_offset": {
+            "value": "None"
+          },
+          "S_PHASE_Has_TUSER": {
+            "value": "Not_Required"
+          }
+        }
+      },
+      "ila_0": {
+        "vlnv": "xilinx.com:ip:ila:6.2",
+        "xci_name": "design_1_ila_0_0",
+        "parameters": {
+          "ALL_PROBE_SAME_MU_CNT": {
+            "value": "1"
+          },
+          "C_ENABLE_ILA_AXI_MON": {
+            "value": "false"
+          },
+          "C_MONITOR_TYPE": {
+            "value": "Native"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "5"
+          },
+          "C_PROBE0_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE0_WIDTH": {
+            "value": "16"
+          },
+          "C_PROBE10_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE11_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE12_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE13_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE14_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE15_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE16_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE17_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE18_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE19_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE1_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE20_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE21_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE22_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE23_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE24_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE25_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE26_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE27_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE28_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE29_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE2_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE30_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE31_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE32_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE33_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE34_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE35_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE36_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE37_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE38_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE39_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE3_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE3_WIDTH": {
+            "value": "8"
+          },
+          "C_PROBE40_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE41_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE42_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE43_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE4_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE5_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE6_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE7_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE8_MU_CNT": {
+            "value": "3"
+          },
+          "C_PROBE9_MU_CNT": {
+            "value": "3"
+          }
+        }
+      },
+      "fir_compiler_0": {
+        "vlnv": "xilinx.com:ip:fir_compiler:7.2",
+        "xci_name": "design_1_fir_compiler_0_0",
+        "parameters": {
+          "Clock_Frequency": {
+            "value": "300.0"
+          },
+          "CoefficientSource": {
+            "value": "COE_File"
+          },
+          "Coefficient_File": {
+            "value": "../../../../../../FIR_2MHz.coe"
+          },
+          "Coefficient_Fractional_Bits": {
+            "value": "0"
+          },
+          "Coefficient_Sets": {
+            "value": "1"
+          },
+          "Coefficient_Sign": {
+            "value": "Signed"
+          },
+          "Coefficient_Structure": {
+            "value": "Symmetric"
+          },
+          "Coefficient_Width": {
+            "value": "16"
+          },
+          "ColumnConfig": {
+            "value": "20,20,60,1"
+          },
+          "Data_Fractional_Bits": {
+            "value": "0"
+          },
+          "Data_Sign": {
+            "value": "Signed"
+          },
+          "Data_Width": {
+            "value": "16"
+          },
+          "Filter_Architecture": {
+            "value": "Systolic_Multiply_Accumulate"
+          },
+          "Output_Rounding_Mode": {
+            "value": "Full_Precision"
+          },
+          "Output_Width": {
+            "value": "32"
+          },
+          "Quantization": {
+            "value": "Integer_Coefficients"
+          },
+          "RateSpecification": {
+            "value": "Input_Sample_Period"
+          },
+          "SamplePeriod": {
+            "value": "1"
+          },
+          "Sample_Frequency": {
+            "value": "0.001"
+          }
+        }
+      },
+      "fir_compiler_1": {
+        "vlnv": "xilinx.com:ip:fir_compiler:7.2",
+        "xci_name": "design_1_fir_compiler_0_1",
+        "parameters": {
+          "Clock_Frequency": {
+            "value": "300.0"
+          },
+          "CoefficientSource": {
+            "value": "COE_File"
+          },
+          "Coefficient_File": {
+            "value": "../../../../../../FIR_12MHz.coe"
+          },
+          "Coefficient_Fractional_Bits": {
+            "value": "0"
+          },
+          "Coefficient_Sets": {
+            "value": "1"
+          },
+          "Coefficient_Sign": {
+            "value": "Signed"
+          },
+          "Coefficient_Structure": {
+            "value": "Symmetric"
+          },
+          "Coefficient_Width": {
+            "value": "16"
+          },
+          "ColumnConfig": {
+            "value": "20,20,60,1"
+          },
+          "Data_Fractional_Bits": {
+            "value": "0"
+          },
+          "Data_Sign": {
+            "value": "Signed"
+          },
+          "Data_Width": {
+            "value": "16"
+          },
+          "Filter_Architecture": {
+            "value": "Systolic_Multiply_Accumulate"
+          },
+          "Output_Rounding_Mode": {
+            "value": "Full_Precision"
+          },
+          "Output_Width": {
+            "value": "32"
+          },
+          "Quantization": {
+            "value": "Integer_Coefficients"
+          },
+          "RateSpecification": {
+            "value": "Input_Sample_Period"
+          },
+          "SamplePeriod": {
+            "value": "1"
+          },
+          "Sample_Frequency": {
+            "value": "0.001"
+          }
+        }
+      },
+      "xlslice_0": {
+        "vlnv": "xilinx.com:ip:xlslice:1.0",
+        "xci_name": "design_1_xlslice_0_0",
+        "parameters": {
+          "DIN_FROM": {
+            "value": "16"
+          },
+          "DIN_TO": {
+            "value": "1"
+          },
+          "DIN_WIDTH": {
+            "value": "17"
+          },
+          "DOUT_WIDTH": {
+            "value": "16"
+          }
+        }
+      },
+      "bfsk_tx_control_0": {
+        "vlnv": "xilinx.com:module_ref:bfsk_tx_control:1.0",
+        "xci_name": "design_1_bfsk_tx_control_0_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "bfsk_tx_control",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "tx_enable": {
+            "direction": "I"
+          },
+          "phase_inc": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "phase_valid": {
+            "direction": "O"
+          },
+          "tx_bit": {
+            "direction": "O"
+          }
+        }
+      },
+      "bfsk_noise_channel_0": {
+        "vlnv": "xilinx.com:module_ref:bfsk_noise_channel:1.0",
+        "xci_name": "design_1_bfsk_noise_channel_0_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "bfsk_noise_channel",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "tx_enable": {
+            "direction": "I"
+          },
+          "signal_in": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "valid_in": {
+            "direction": "I"
+          },
+          "signal_out": {
+            "direction": "O",
+            "left": "16",
+            "right": "0"
+          },
+          "valid_out": {
+            "direction": "O"
+          }
+        }
+      },
+      "bfsk_rx_detector_0": {
+        "vlnv": "xilinx.com:module_ref:bfsk_rx_detector:1.0",
+        "xci_name": "design_1_bfsk_rx_detector_0_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "bfsk_rx_detector",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "fir1_data": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "fir2_data": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "fir1_valid": {
+            "direction": "I"
+          },
+          "fir2_valid": {
+            "direction": "I"
+          },
+          "cal_done": {
+            "direction": "O"
+          },
+          "noise_floor1": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "noise_floor2": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "energy1": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "energy2": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "rx_bit": {
+            "direction": "O"
+          },
+          "rx_valid": {
+            "direction": "O"
+          },
+          "signal_detected": {
+            "direction": "O"
+          }
+        }
+      },
+      "clk_wiz": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "design_1_clk_wiz_0",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "200.0"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "162.035"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "164.985"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "20.000"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "20.000"
+          },
+          "MMCM_CLKIN2_PERIOD": {
+            "value": "10.0"
+          },
+          "PRIM_IN_FREQ": {
+            "value": "50"
+          }
+        }
+      },
+      "bfsk_rx_buffer_0": {
+        "vlnv": "xilinx.com:module_ref:bfsk_rx_buffer:1.0",
+        "xci_name": "design_1_bfsk_rx_buffer_0_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "bfsk_rx_buffer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rx_bit": {
+            "direction": "I"
+          },
+          "rx_valid": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "data_ready": {
+            "direction": "O"
+          }
+        }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_1_xlconstant_0_0",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      }
+    },
+    "nets": {
+      "processing_system7_0_FCLK_CLK0": {
+        "ports": [
+          "clk_wiz/clk_out1",
+          "dds_compiler_0/aclk",
+          "ila_0/clk",
+          "fir_compiler_0/aclk",
+          "fir_compiler_1/aclk",
+          "bfsk_tx_control_0/clk",
+          "bfsk_noise_channel_0/clk",
+          "bfsk_rx_detector_0/clk",
+          "bfsk_rx_buffer_0/clk"
+        ]
+      },
+      "bfsk_tx_control_0_phase_inc": {
+        "ports": [
+          "bfsk_tx_control_0/phase_inc",
+          "dds_compiler_0/s_axis_phase_tdata"
+        ]
+      },
+      "bfsk_tx_control_0_phase_valid": {
+        "ports": [
+          "bfsk_tx_control_0/phase_valid",
+          "dds_compiler_0/s_axis_phase_tvalid"
+        ]
+      },
+      "dds_compiler_0_m_axis_data_tdata": {
+        "ports": [
+          "dds_compiler_0/m_axis_data_tdata",
+          "ila_0/probe0",
+          "bfsk_noise_channel_0/signal_in"
+        ]
+      },
+      "dds_compiler_0_m_axis_data_tvalid": {
+        "ports": [
+          "dds_compiler_0/m_axis_data_tvalid",
+          "ila_0/probe1",
+          "bfsk_noise_channel_0/valid_in"
+        ]
+      },
+      "bfsk_tx_control_0_tx_bit": {
+        "ports": [
+          "bfsk_tx_control_0/tx_bit",
+          "ila_0/probe2"
+        ]
+      },
+      "bfsk_noise_channel_0_signal_out": {
+        "ports": [
+          "bfsk_noise_channel_0/signal_out",
+          "xlslice_0/Din"
+        ]
+      },
+      "xlslice_0_Dout": {
+        "ports": [
+          "xlslice_0/Dout",
+          "fir_compiler_0/s_axis_data_tdata",
+          "fir_compiler_1/s_axis_data_tdata"
+        ]
+      },
+      "bfsk_noise_channel_0_valid_out": {
+        "ports": [
+          "bfsk_noise_channel_0/valid_out",
+          "fir_compiler_0/s_axis_data_tvalid",
+          "fir_compiler_1/s_axis_data_tvalid"
+        ]
+      },
+      "fir_compiler_0_m_axis_data_tdata": {
+        "ports": [
+          "fir_compiler_0/m_axis_data_tdata",
+          "bfsk_rx_detector_0/fir1_data"
+        ]
+      },
+      "fir_compiler_1_m_axis_data_tdata": {
+        "ports": [
+          "fir_compiler_1/m_axis_data_tdata",
+          "bfsk_rx_detector_0/fir2_data"
+        ]
+      },
+      "fir_compiler_1_m_axis_data_tvalid": {
+        "ports": [
+          "fir_compiler_1/m_axis_data_tvalid",
+          "bfsk_rx_detector_0/fir2_valid"
+        ]
+      },
+      "fir_compiler_0_m_axis_data_tvalid": {
+        "ports": [
+          "fir_compiler_0/m_axis_data_tvalid",
+          "bfsk_rx_detector_0/fir1_valid"
+        ]
+      },
+      "bfsk_rx_detector_0_cal_done": {
+        "ports": [
+          "bfsk_rx_detector_0/cal_done",
+          "bfsk_tx_control_0/tx_enable",
+          "bfsk_noise_channel_0/tx_enable"
+        ]
+      },
+      "clk_in1_0_1": {
+        "ports": [
+          "clk_50MHz",
+          "clk_wiz/clk_in1"
+        ]
+      },
+      "bfsk_rx_detector_0_rx_bit": {
+        "ports": [
+          "bfsk_rx_detector_0/rx_bit",
+          "bfsk_rx_buffer_0/rx_bit"
+        ]
+      },
+      "bfsk_rx_detector_0_rx_valid": {
+        "ports": [
+          "bfsk_rx_detector_0/rx_valid",
+          "bfsk_rx_buffer_0/rx_valid"
+        ]
+      },
+      "bfsk_rx_buffer_0_data_ready": {
+        "ports": [
+          "bfsk_rx_buffer_0/data_ready",
+          "ila_0/probe4"
+        ]
+      },
+      "bfsk_rx_buffer_0_data_out": {
+        "ports": [
+          "bfsk_rx_buffer_0/data_out",
+          "ila_0/probe3"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "clk_wiz/reset"
+        ]
+      }
+    }
+  }
+}
