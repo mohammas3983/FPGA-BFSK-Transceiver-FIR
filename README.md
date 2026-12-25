@@ -3,11 +3,11 @@
 
   <br/><br/>
 
-  [![Repo](https://img.shields.io/badge/Repository-FPGA--BFSK--Transceiver--FIR-0ea5e9?style=for-the-badge)](https://github.com/mohammas3983/FPGA-BFSK-Transceiver-FIR)
-  [![Files](https://img.shields.io/badge/Tracked%20Files-27-34d399?style=for-the-badge)](#complete-file-by-file-inventory)
-  [![HDL](https://img.shields.io/badge/HDL%20Sources-8-a78bfa?style=for-the-badge)](#exhaustive-module--interface-reference)
-  [![Constraints](https://img.shields.io/badge/XDC%20Files-7-f59e0b?style=for-the-badge)](#constraints--xdc-reference)
-  [![License](https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge)](LICENSE)
+  <a href="https://github.com/mohammas3983/FPGA-BFSK-Transceiver-FIR"><img alt="Repo" src="https://img.shields.io/badge/Repository-FPGA--BFSK--Transceiver--FIR-0ea5e9?style=for-the-badge" /></a>
+  <a href="#complete-file-by-file-inventory"><img alt="Files" src="https://img.shields.io/badge/Tracked%20Files-27-34d399?style=for-the-badge" /></a>
+  <a href="#exhaustive-module--interface-reference"><img alt="HDL" src="https://img.shields.io/badge/HDL%20Sources-8-a78bfa?style=for-the-badge" /></a>
+  <a href="#constraints--xdc-reference"><img alt="Constraints" src="https://img.shields.io/badge/XDC%20Files-7-f59e0b?style=for-the-badge" /></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge" /></a>
 
   <p><strong>English</strong> | <a href="README.fa.md">نسخه فارسی (مستندات کامل)</a></p>
   
