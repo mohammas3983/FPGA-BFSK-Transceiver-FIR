@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <rect width="1200" height="320" rx="16" fill="#0b1220"/>
+  <text x="600" y="38" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">BFSK Baseband-to-Carrier Loopback &amp; Dual-FIR Detection Pipeline</text>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+  <rect x="30" y="110" width="155" height="110" rx="10" fill="#132238" stroke="#38bdf8" stroke-width="2"/>
+  <text x="107" y="142" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="12" font-weight="700">bfsk_tx_control</text>
+  <text x="107" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">16-bit FRAME</text>
+  <text x="107" y="184" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">1000 cyc / bit</text>
+
+  <rect x="215" y="110" width="135" height="110" rx="10" fill="#172a45" stroke="#a78bfa" stroke-width="2"/>
+  <text x="282" y="148" text-anchor="middle" fill="#c4b5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">DDS Compiler</text>
+  <text x="282" y="172" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">2 MHz / 12 MHz</text>
+  <text x="282" y="190" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">16-bit sine</text>
+
+  <rect x="380" y="110" width="165" height="110" rx="10" fill="#2a1f3d" stroke="#f59e0b" stroke-width="2"/>
+  <text x="462" y="142" text-anchor="middle" fill="#fbbf24" font-family="Consolas, monospace" font-size="12" font-weight="700">bfsk_noise_channel</text>
+  <text x="462" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">16-bit LFSR 0xACE1</text>
+  <text x="462" y="184" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">Noise [-128,+127]</text>
+
+  <rect x="585" y="70" width="150" height="80" rx="10" fill="#132a2e" stroke="#38bdf8" stroke-width="2"/>
+  <text x="660" y="104" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, monospace" font-size="12" font-weight="700">FIR 2 MHz</text>
+  <text x="660" y="126" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">FIR_2MHz.coe</text>
+
+  <rect x="585" y="180" width="150" height="80" rx="10" fill="#132a2e" stroke="#f59e0b" stroke-width="2"/>
+  <text x="660" y="214" text-anchor="middle" fill="#fcd34d" font-family="Consolas, monospace" font-size="12" font-weight="700">FIR 12 MHz</text>
+  <text x="660" y="236" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">FIR_12MHz.coe</text>
+
+  <rect x="775" y="105" width="190" height="120" rx="10" fill="#172a45" stroke="#22d3ee" stroke-width="2"/>
+  <text x="870" y="138" text-anchor="middle" fill="#22d3ee" font-family="Consolas, monospace" font-size="12" font-weight="700">bfsk_rx_detector</text>
+  <text x="870" y="160" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">Energy: y1² vs y2²</text>
+  <text x="870" y="178" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="10">Noise-Floor Cal</text>
+  <text x="870" y="196" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">Thresh = floor &gt;&gt; 3</text>
+
+  <rect x="1000" y="110" width="170" height="110" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+  <text x="1085" y="142" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="12" font-weight="700">bfsk_rx_buffer</text>
+  <text x="1085" y="166" text-anchor="middle" fill="#ecfdf5" font-family="Consolas, monospace" font-size="10">Match 10110101</text>
+  <text x="1085" y="186" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="10">→ data_out[7:0]</text>
+
+  <g stroke="#22d3ee" stroke-width="2.2" fill="none" marker-end="url(#arr2)">
+    <path d="M 185 165 L 215 165"/>
+    <path d="M 350 165 L 380 165"/>
+    <path d="M 545 165 L 565 165 L 565 110 L 585 110"/>
+    <path d="M 545 165 L 565 165 L 565 220 L 585 220"/>
+    <path d="M 735 110 L 755 110 L 755 145 L 775 145"/>
+    <path d="M 735 220 L 755 220 L 755 185 L 775 185"/>
+    <path d="M 965 165 L 1000 165"/>
+  </g>
+</svg>
